@@ -8,15 +8,16 @@ Product UI captures used on the Marreq public website.
 |------|-------------|
 | `dashboard.png` | Project overview |
 | `requirements.png` | Requirements list |
-| `requirement-detail.png` | Requirement detail |
+| `workflow.png` | Requirement workflow designer |
+| `use-case.png` | Use case, Flow view |
 | `matrix.png` | Traceability matrix |
 | `tests.png` | Verification management |
-| `categories.png` | Categories / applicability |
+| `reports.png` | Coverage & gaps report |
 | `hero-dashboard.webp` | Optimized hero image |
 
 ## Guidelines
 
-- Prefer 1920×1080 PNG for gallery assets
+- Prefer 1920×1080 PNG, taken from a 1440×810 window so that the text stays readable
 - Keep file sizes reasonable for GitHub Pages
 - Capture meaningful product workflows rather than settings-only screens
 
